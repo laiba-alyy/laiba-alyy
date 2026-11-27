@@ -33,8 +33,10 @@ Databases: PostgreSQL, MongoDB
 Tools: Git, GitHub, Playwright
 
 🌱 Currently
+
 Learning agentic AI
 Building more RAG and LLM projects
+
 📫 Connect
 LinkedIn: linkedin.com/in/laiba-ali-aa2417368
 Email: laiba47163@gmail.com
